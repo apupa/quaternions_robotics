@@ -64,7 +64,7 @@ The test checks that the C++ code gives the same numbers as the Python code on t
 
 ## Citation
 
-If you use this code, please cite the paper (reference to be completed upon publication).
+If you use this code, please cite the paper (arXiv identifier to be added).
 
 ## License
 
