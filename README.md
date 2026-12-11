@@ -5,6 +5,8 @@ Python and C++ code of the appendix of
 > A. Pupa, D. Onfiani, C. Secchi,
 > *Pose Error in Robotics: A Geometric Tutorial with Complex Numbers, Quaternions and Dual Quaternions*.
 
+The PDF of the paper is in [paper/pose_error_in_robotics.pdf](paper/pose_error_in_robotics.pdf).
+
 The files contain the appendix listings without changes, so the code can be copied without retyping it from the PDF.
 
 | Paper | Python | C++ |
