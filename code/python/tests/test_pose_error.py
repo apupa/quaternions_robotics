@@ -1,4 +1,4 @@
-"""Checks of the Python listings. Run with `pytest` or `python tests/test_python.py`.
+"""Checks of the Python listings. Run with `pytest` or `python test_pose_error.py`.
 
 Each error is checked against its definition: the rotation vector theta_e,
 or the spatial twist (d_e, theta_e), held for unit time, must take the
@@ -9,7 +9,7 @@ import sys
 
 import numpy as np
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "python"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from pose_error import (dq_conj, dq_mul, orientation_error, pose_error,  # noqa: E402
                         pose_to_dq, quat_conj, quat_mul, renormalise,
                         tcp_velocity)

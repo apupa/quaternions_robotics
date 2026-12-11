@@ -1,5 +1,5 @@
 // Checks that the C++ listings give the same numbers as the Python ones,
-// on the cases written by tools/make_cases.py.
+// on the cases written by code/python/tests/make_cases.py.
 #include <cstdio>
 #include <fstream>
 #include <sstream>
@@ -11,7 +11,7 @@
 
 int main(int argc, char** argv)
 {
-  const std::string path = argc > 1 ? argv[1] : "tests/cases.csv";
+  const std::string path = argc > 1 ? argv[1] : "cases.csv";
   std::ifstream in(path);
   if (!in) {
     std::fprintf(stderr, "cannot open %s\n", path.c_str());

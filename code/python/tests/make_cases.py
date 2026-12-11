@@ -1,15 +1,15 @@
-"""Write tests/cases.csv: random inputs and the outputs of the Python listings.
+"""Write code/cpp/tests/cases.csv: random inputs and the outputs of the Python listings.
 
 The C++ test reads this file and checks that the C++ listings give the
-same numbers. Run from the repository root: python tools/make_cases.py
+same numbers. Run: python make_cases.py
 """
 import os
 import sys
 
 import numpy as np
 
-ROOT = os.path.join(os.path.dirname(__file__), "..")
-sys.path.insert(0, os.path.join(ROOT, "python"))
+HERE = os.path.dirname(__file__)
+sys.path.insert(0, os.path.join(HERE, ".."))
 from pose_error import orientation_error, pose_error, pose_to_dq  # noqa: E402
 
 rng = np.random.default_rng(1)
@@ -40,6 +40,6 @@ for i in range(200):
 
 header = ("px,py,pz,qw,qx,qy,qz,pdx,pdy,pdz,qdw,qdx,qdy,qdz,"
           "tox,toy,toz,dex,dey,dez,tex,tey,tez")
-np.savetxt(os.path.join(ROOT, "tests", "cases.csv"), np.array(rows),
+np.savetxt(os.path.join(HERE, "..", "..", "cpp", "tests", "cases.csv"), np.array(rows),
            delimiter=",", header=header, comments="", fmt="%.17g")
 print(f"wrote {len(rows)} cases")
